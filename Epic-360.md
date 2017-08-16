@@ -1,1 +1,1 @@
-github.com/theteapot/Epic360
+www.github.com/theteapot/Epic360
